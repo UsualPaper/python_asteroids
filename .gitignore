@@ -11,3 +11,4 @@ wheels/
 
 # game_state / saves
 game_state.jsonl
+game_events.jsonl
